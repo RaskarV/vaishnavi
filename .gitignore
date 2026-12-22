@@ -5,3 +5,4 @@ node_modules/
 supabase/.env
 supabase/.temp/
 Thumbs.db
+saree-images
