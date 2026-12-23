@@ -1,4 +1,4 @@
-# Catalogue report — generated 2026-12-17
+# Catalogue report — generated 2026-12-23
 
 Source: `Details_for_website.xlsx` · **346 sarees in the sheet** · **33 shown on the site** · 68 sold (hidden) · 12 shown as “Price on request” (no selling price in the sheet) · 33 with photos
 
